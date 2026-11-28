@@ -1,0 +1,26 @@
+feature,group,type,description
+landmass,Country,Categorical,"1=N.America, 2=S.America, 3=Europe, 4=Africa, 5=Asia, 6=Oceania"
+zone,Country,Categorical,"Geographic quadrant based on Greenwich and the Equator: 1=NE, 2=SE, 3=SW, 4=NW"
+area,Country,Numeric,Area in thousands of square km
+population,Country,Numeric,Population in round millions
+language,Country,Categorical,"1=English, 2=Spanish, 3=French, 4=German, 5=Slavic, 6=Other Indo-European, 7=Chinese, 8=Arabic, 9=Japanese/Turkish/Finnish/Magyar, 10=Others"
+bars,Structure,Numeric,Number of vertical bars
+stripes,Structure,Numeric,Number of horizontal stripes
+colours,Structure,Numeric,Number of different colours
+red,Structure,Binary,"1 if red is present, otherwise 0"
+green,Structure,Binary,"1 if green is present, otherwise 0"
+blue,Structure,Binary,"1 if blue is present, otherwise 0"
+gold,Structure,Binary,"1 if gold (also yellow) is present, otherwise 0"
+white,Structure,Binary,"1 if white is present, otherwise 0"
+black,Structure,Binary,"1 if black is present, otherwise 0"
+orange,Structure,Binary,"1 if orange (also brown) is present, otherwise 0"
+circles,Structure,Numeric,Number of circles
+crosses,Structure,Numeric,Number of upright crosses
+saltires,Structure,Numeric,Number of diagonal crosses
+quarters,Structure,Numeric,Number of quartered sections
+sunstars,Structure,Numeric,Number of sun or star symbols
+crescent,Structure,Binary,"1 if a crescent moon symbol is present, otherwise 0"
+triangle,Structure,Binary,"1 if any triangle is present, otherwise 0"
+icon,Structure,Binary,"1 if an inanimate image (e.g. a boat) is present, otherwise 0"
+animate,Structure,Binary,"1 if an animate image (e.g. an eagle, a tree, a hand) is present, otherwise 0"
+text,Structure,Binary,"1 if any letters or writing (e.g. a motto) are present, otherwise 0"
